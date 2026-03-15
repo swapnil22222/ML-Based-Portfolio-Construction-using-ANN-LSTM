@@ -1,0 +1,7 @@
+Step 1 — Choose LSTM Lookback Window
+Step 2 — Create LSTM Dataset
+Step 3 — Check Dataset Shape
+Step 4 — Train/Test Split (Time Series)
+Step 5 — Build the LSTM Model
+Step 6 — Compile Model
+Step 7 — Train LSTM
